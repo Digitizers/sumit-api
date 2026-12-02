@@ -277,6 +277,10 @@ Built against SUMIT's documented REST API — <https://app.sumit.co.il/developer
 
 ---
 
+## Built by Digitizer
+
+This project is built and maintained by [Digitizer](https://www.digitizer.studio/vibe-coding-ecommerce-sumit/).
+
 ## License
 
 [MIT](LICENSE)
